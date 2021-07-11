@@ -1,0 +1,19 @@
+push_back(element e)	 ==> Chèn phần tử e vào cuối của deque
+push_front(element e)	 ==> Chèn phần tử e vào đầu của deque
+insert(iterator i, element e)  ==> Chèn phần tử e vào vị trí trỏ tới bởi iterator i trong deque
+insert(iterator i, int count, element e)  ==> Chèn phần tử e vào vị trí
+insert(iterator i, iterator first, iterator last)  ==> Chèn phần tử e trong khoảng [first, last] vào vị trí trỏ tới bởi i trong deque
+  with: i – Specifies the position where the element/elements are to be inserted.
+  ex : deque<int>::iterator i = dq.begin();
+       i= dq.insert(i, 10);
+
+
+ max_size()   ==>   Trả về số lượng phần tử mà deque có thể chứa
+
+swap()  Swap các phần tử giữa 2 deque
+
+
+ex: 
+stp 1: create a deque with a array (arr) 👍 
+  int size = arr.size();
+  deque<int> dq(a, a + size);
