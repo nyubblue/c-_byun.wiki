@@ -46,7 +46,7 @@ Note: microsoft windows use UTF-16 characters encoding
 🔢 declare: include <tchar.h> for TCHAR Data types
 
 🔢 Keywork: "working with Strings" 
-
+SetWindowText function changes the text of the specified window's title bar (if it has one). If the specified window is a control, the text of the control is changed. However, SetWindowText cannot change the text of a control in another application.
  
 
 
